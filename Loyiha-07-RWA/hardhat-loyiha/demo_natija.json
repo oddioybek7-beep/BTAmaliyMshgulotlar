@@ -1,0 +1,81 @@
+{
+  "pasport": {
+    "pasportCID": "bafkreief2ir6nqszv65sbcchgv6zo54cdqlvo64ufpa2feundznchuhyr4",
+    "hujjatlarMerkleIldizi": "0x93ba6f26ad017104392d1d9452ef3fac5de41f3c15cbfa962ccd17d7e8568020",
+    "kadastrRaqami": "10:05:02:01:0123",
+    "jamiUlush": 10000,
+    "baho_som": 1200000000,
+    "ulushNarxi_som": 120000,
+    "hujjatlar": [
+      {
+        "nom": "1_kadastr_kochirma.txt",
+        "cid": "bafkreigj54nkg4pmidclrmhplwl5sedbnoohkhaodbq6gtrdue77mpjiry",
+        "sha256": "0xc9ef1aa371ec40c4b8b0ef5d97d910616b9c751c0e1861e34e23a13ff63d288e",
+        "hajm": 318
+      },
+      {
+        "nom": "2_baholash_hisoboti.txt",
+        "cid": "bafkreigq2ihtyucnpbhgk2b7q2cis6b5k7mcprqbzjr3k3enqduflrmdcy",
+        "sha256": "0xd0d20f3c504d784e65683f868489783d57d827c601ca63b56c8d80e855c58316",
+        "hajm": 253
+      },
+      {
+        "nom": "3_ijara_shartnomasi.txt",
+        "cid": "bafkreifr5br6uqstsbwue3ibzxpw5w46x4rvcuy65t7vzdv75eyzrkhyqe",
+        "sha256": "0xb1e863ea4253906d426d01cddf6edb9ebf2351531eecff5c8ebfe93198a8f881",
+        "hajm": 262
+      },
+      {
+        "nom": "4_sugurta_polisi.txt",
+        "cid": "bafkreiecyucd76uygmpulgbic2eqd4u4uupuq2qvd637jcoswvq7tuwa2q",
+        "sha256": "0x82c5043ffa98331f459828168901f29ca51f486a151fb7f489d2b561f9d2c0d4",
+        "hajm": 189
+      }
+    ]
+  },
+  "manzillar": {
+    "kyc": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+    "mulk": "0x9fE46736679d2D9a65F0992F2272dE9f3c7fa6e0",
+    "som": "0xe7f1725E7734CE288F8367e1Bb143E90bb3F0512"
+  },
+  "jadval": [
+    {
+      "egasi": "emitent (SPV)",
+      "ulush": 6499,
+      "olingan": "0 so'm",
+      "olinishiMumkin": "19 497 000 so'm"
+    },
+    {
+      "egasi": "ali",
+      "ulush": 1000,
+      "olingan": "3 000 000 so'm",
+      "olinishiMumkin": "0 so'm"
+    },
+    {
+      "egasi": "vali",
+      "ulush": 2000,
+      "olingan": "0 so'm",
+      "olinishiMumkin": "6 500 000 so'm"
+    },
+    {
+      "egasi": "gani",
+      "ulush": 501,
+      "olingan": "0 so'm",
+      "olinishiMumkin": "1 003 000 so'm"
+    }
+  ],
+  "gaz": {
+    "deploy: KYCReestr": 633528,
+    "deploy: MulkUlushi": 3072717,
+    "kyc.qoshish": 71743,
+    "obyektTaklif": 231977,
+    "huquqiyTekshiruv": 34560,
+    "tokenlashtirish (mint)": 119422,
+    "sotuvgaQoyish": 72848,
+    "sotibOlish": 111088,
+    "ijaraKiritish": 112449,
+    "safeTransferFrom (KYC tekshiruv bilan)": 105216,
+    "daromadniOlish": 73761
+  },
+  "jamiDaromad": "30 000 000 so'm"
+}

@@ -1,0 +1,49 @@
+{
+  "name": "Toshkent, Yunusobod tumani — tijorat binosi (NAMUNA)",
+  "description": "Ko'chmas mulk ob'ektining ulushli tokeni. 1 token = ob'ektning 1/10000 ulushi. Faqat KYC ro'yxatidagi manzillar egalik qila oladi. Ijara daromadi ulushga mutanosib taqsimlanadi.",
+  "decimals": 0,
+  "properties": {
+    "kadastrRaqami": "10:05:02:01:0123",
+    "manzil": "Toshkent sh., Yunusobod tumani, NAMUNA ko'chasi, 1-uy",
+    "turi": "Tijorat ko'chmas mulki (ofis)",
+    "maydon_m2": 420,
+    "qurilganYil": 2019,
+    "baho": {
+      "summa_som": 1200000000,
+      "baholovchi": "NAMUNA baholash MChJ",
+      "sana": "2026-11-01"
+    },
+    "tokenlashtirish": {
+      "standart": "ERC-1155",
+      "jamiUlush": 10000,
+      "ulushNarxi_som": 120000,
+      "oylikIjara_som": 10000000,
+      "emitent": "NAMUNA Mulk SPV AJ (maxsus maqsadli kompaniya)",
+      "huquqiyShakl": "Ob'ekt SPV balansida; tokenlar SPV aksiyalarini ifodalaydi (PQ-359 bo'yicha tokenlashtirilgan aksiyalar)"
+    },
+    "hujjatlar": [
+      {
+        "nom": "1_kadastr_kochirma.txt",
+        "uri": "ipfs://bafkreigj54nkg4pmidclrmhplwl5sedbnoohkhaodbq6gtrdue77mpjiry",
+        "sha256": "0xc9ef1aa371ec40c4b8b0ef5d97d910616b9c751c0e1861e34e23a13ff63d288e"
+      },
+      {
+        "nom": "2_baholash_hisoboti.txt",
+        "uri": "ipfs://bafkreigq2ihtyucnpbhgk2b7q2cis6b5k7mcprqbzjr3k3enqduflrmdcy",
+        "sha256": "0xd0d20f3c504d784e65683f868489783d57d827c601ca63b56c8d80e855c58316"
+      },
+      {
+        "nom": "3_ijara_shartnomasi.txt",
+        "uri": "ipfs://bafkreifr5br6uqstsbwue3ibzxpw5w46x4rvcuy65t7vzdv75eyzrkhyqe",
+        "sha256": "0xb1e863ea4253906d426d01cddf6edb9ebf2351531eecff5c8ebfe93198a8f881"
+      },
+      {
+        "nom": "4_sugurta_polisi.txt",
+        "uri": "ipfs://bafkreiecyucd76uygmpulgbic2eqd4u4uupuq2qvd637jcoswvq7tuwa2q",
+        "sha256": "0x82c5043ffa98331f459828168901f29ca51f486a151fb7f489d2b561f9d2c0d4"
+      }
+    ],
+    "hujjatlarMerkleIldizi": "0x93ba6f26ad017104392d1d9452ef3fac5de41f3c15cbfa962ccd17d7e8568020",
+    "ogohlantirish": "O'quv prototipi. Hujjatlar NAMUNA, haqiqiy ob'ektga tegishli emas."
+  }
+}

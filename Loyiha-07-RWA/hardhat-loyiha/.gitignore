@@ -1,0 +1,11 @@
+node_modules/
+artifacts/
+cache/
+coverage/
+coverage.json
+typechain-types/
+gas-report.txt
+
+# veb-interfeys: har safar web:deploy yaratadi
+web/config.js
+web/pasport.json

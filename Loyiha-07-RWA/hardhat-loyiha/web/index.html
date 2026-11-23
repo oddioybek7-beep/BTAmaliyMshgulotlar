@@ -1,0 +1,494 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RWA Mulk Ulushi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #F5F4FB; --sirt: #FFFFFF; --sirt-2: #F0EEFA; --chiziq: #E3E0F2; --matn: #18163A; --matn-2: #5D5A7E; --matn-3: #8C89A8;
+      --asosiy: #4B3FD1; --asosiy-2: #6C61F0; --asosiy-och: #ECEAFF; --oltin: #C9A04E; --oltin-och: #FBF3E2;
+      --ok: #148A5B; --ok-och: #E2F5EC; --xato: #C9372C; --xato-och: #FCE8E6; --ogoh: #B7791F; --ogoh-och: #FDF2DF;
+      --soya: 0 1px 2px rgba(24,22,58,.05), 0 6px 24px -8px rgba(24,22,58,.12);
+      --hero-1: #1E1A4D; --hero-2: #3B2FA8; --r: 16px;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0F0E1F; --sirt: #18172E; --sirt-2: #201F3A; --chiziq: #2C2A4A; --matn: #EDECFA; --matn-2: #A9A6CC; --matn-3: #7C79A0;
+        --asosiy: #8B82FF; --asosiy-2: #A69FFF; --asosiy-och: #262257; --oltin: #E2BE72; --oltin-och: #3A3020;
+        --ok: #3DD69A; --ok-och: #133A2C; --xato: #FF7A6E; --xato-och: #3E1C1A; --ogoh: #F2B45A; --ogoh-och: #3B2D16;
+        --soya: 0 1px 2px rgba(0,0,0,.3), 0 8px 28px -10px rgba(0,0,0,.6); --hero-1: #0B0A1C; --hero-2: #2A2380;
+      }
+    }
+    * { box-sizing: border-box; }
+    [hidden] { display: none !important; }
+    body { margin: 0; font-family: Inter, system-ui, -apple-system, "Segoe UI", sans-serif; font-size: 14.5px; color: var(--matn); background: var(--bg); -webkit-font-smoothing: antialiased; }
+    h1, h2, h3, .raqam { font-family: Manrope, Inter, sans-serif; }
+    .mono, code { font-family: "JetBrains Mono", ui-monospace, Consolas, monospace; font-size: 12.5px; }
+    button { font: inherit; }
+
+    /* ───── Yuqori panel ───── */
+    .topbar { position: sticky; top: 0; z-index: 20; backdrop-filter: blur(12px); background: color-mix(in srgb, var(--hero-1) 88%, transparent); color: #fff; }
+    .topbar-ichi { max-width: 1240px; margin: 0 auto; padding: 10px 20px; display: flex; align-items: center; gap: 16px; }
+    .logo { display: flex; align-items: center; gap: 10px; font-family: Manrope; font-weight: 800; font-size: 16px; white-space: nowrap; }
+    .logo-belgi { width: 30px; height: 30px; border-radius: 9px; background: linear-gradient(135deg, var(--oltin), #F3D894); display: grid; place-items: center; color: var(--hero-1); font-size: 15px; }
+    .tarmoq { margin-left: auto; display: flex; align-items: center; gap: 8px; font-size: 12.5px; color: rgba(255,255,255,.75); white-space: nowrap; }
+    .nuqta { width: 8px; height: 8px; border-radius: 50%; background: #3DD69A; box-shadow: 0 0 0 4px rgba(61,214,154,.2); }
+    .nuqta.yoq { background: #FF7A6E; box-shadow: 0 0 0 4px rgba(255,122,110,.2); }
+
+    /* ───── Hero ───── */
+    .hero { background: radial-gradient(1200px 400px at 85% -10%, rgba(201,160,78,.25), transparent 60%), linear-gradient(160deg, var(--hero-1), var(--hero-2)); color: #fff; }
+    .hero-ichi { max-width: 1240px; margin: 0 auto; padding: 28px 20px 92px; display: grid; grid-template-columns: 1.4fr 1fr; gap: 28px; align-items: center; }
+    .yorliq { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; padding: 5px 10px; border-radius: 99px; background: rgba(255,255,255,.12); color: #F3D894; }
+    .hero h1 { margin: 12px 0 6px; font-size: clamp(22px, 3vw, 32px); line-height: 1.15; font-weight: 800; }
+    .manzil { color: rgba(255,255,255,.72); margin: 0 0 18px; }
+    .statlar { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+    .stat { background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.12); border-radius: 14px; padding: 12px 14px; min-width: 0; }
+    .stat span { display: block; font-size: 12px; color: rgba(255,255,255,.65); margin-bottom: 4px; }
+    .stat b { font-family: Manrope; font-size: 18px; font-weight: 800; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; display: block; }
+    .stat.oltin b { color: #F3D894; }
+    .bino { width: 100%; max-width: 380px; justify-self: end; filter: drop-shadow(0 30px 40px rgba(0,0,0,.35)); }
+
+    /* ───── Asosiy maket ───── */
+    .konteyner { max-width: 1240px; margin: -64px auto 40px; padding: 0 20px; display: grid; gap: 18px; position: relative; }
+    .karta { background: var(--sirt); border: 1px solid var(--chiziq); border-radius: var(--r); box-shadow: var(--soya); padding: 20px; min-width: 0; }
+    .karta-sarlavha { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
+    .karta h2 { margin: 0; font-size: 16px; font-weight: 800; }
+    .karta .kichik { font-size: 12.5px; color: var(--matn-3); }
+    .ikki { display: grid; grid-template-columns: 1fr 1.35fr; gap: 18px; }
+
+    /* Hisob tanlash */
+    .hisoblar { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 8px; }
+    .chip { display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 12px 6px 10px; border-radius: 14px; border: 1.5px solid var(--chiziq); background: var(--sirt); cursor: pointer; transition: .15s; color: var(--matn); min-width: 0; }
+    .chip:hover { border-color: var(--asosiy-2); transform: translateY(-1px); }
+    .chip.faol { border-color: var(--asosiy); background: var(--asosiy-och); box-shadow: 0 0 0 3px color-mix(in srgb, var(--asosiy) 18%, transparent); }
+    .avatar { width: 38px; height: 38px; border-radius: 12px; display: grid; place-items: center; font-family: Manrope; font-weight: 800; color: #fff; font-size: 15px; position: relative; }
+    .avatar .kyc { position: absolute; right: -4px; bottom: -4px; width: 16px; height: 16px; border-radius: 50%; border: 2px solid var(--sirt); font-size: 9px; display: grid; place-items: center; }
+    .chip-nom { font-weight: 600; font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
+    .chip-rol { font-size: 11px; color: var(--matn-3); white-space: nowrap; }
+
+    /* Bosqichlar */
+    .bosqichlar { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; position: relative; margin: 6px 0 4px; }
+    .bosqich { text-align: center; position: relative; padding-top: 2px; }
+    .bosqich::before { content: ""; position: absolute; top: 17px; left: -50%; width: 100%; height: 3px; background: var(--chiziq); z-index: 0; }
+    .bosqich:first-child::before { display: none; }
+    .bosqich.otdi::before, .bosqich.joriy::before { background: var(--asosiy); }
+    .doira { width: 36px; height: 36px; border-radius: 50%; margin: 0 auto 8px; display: grid; place-items: center; background: var(--sirt-2); color: var(--matn-3); border: 2px solid var(--chiziq); font-weight: 700; position: relative; z-index: 1; font-family: Manrope; }
+    .bosqich.otdi .doira { background: var(--asosiy); border-color: var(--asosiy); color: #fff; }
+    .bosqich.joriy .doira { background: var(--sirt); border-color: var(--asosiy); color: var(--asosiy); box-shadow: 0 0 0 5px var(--asosiy-och); }
+    .bosqich.rad .doira { background: var(--xato); border-color: var(--xato); color: #fff; }
+    .bosqich b { display: block; font-size: 13px; } .bosqich small { color: var(--matn-3); font-size: 11.5px; }
+    .maslahat { margin-top: 16px; display: flex; gap: 12px; align-items: center; padding: 12px 14px; border-radius: 12px; background: var(--oltin-och); border: 1px solid color-mix(in srgb, var(--oltin) 35%, transparent); }
+    .maslahat .belgi { width: 32px; height: 32px; flex: 0 0 32px; border-radius: 10px; background: var(--oltin); color: #fff; display: grid; place-items: center; font-weight: 800; }
+    .maslahat p { margin: 0; flex: 1; font-size: 13.5px; }
+    .maslahat button { flex: 0 0 auto; }
+
+    /* Mening hisobim */
+    .men { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .men div { background: var(--sirt-2); border-radius: 12px; padding: 12px; min-width: 0; }
+    .men span { font-size: 12px; color: var(--matn-3); display: block; margin-bottom: 3px; }
+    .men b { font-family: Manrope; font-size: 17px; font-weight: 800; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; display: block; }
+    .men .katta { grid-column: 1 / -1; background: linear-gradient(135deg, var(--asosiy), var(--asosiy-2)); color: #fff; display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+    .men .katta span { color: rgba(255,255,255,.75); }
+    .men .katta b { font-size: 22px; }
+    .men .katta button { background: #fff; color: var(--asosiy); }
+    .belgilar { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 12px; }
+    .teg { font-size: 11.5px; font-weight: 600; padding: 3px 9px; border-radius: 99px; background: var(--sirt-2); color: var(--matn-2); }
+    .teg.ok { background: var(--ok-och); color: var(--ok); } .teg.xato { background: var(--xato-och); color: var(--xato); } .teg.asosiy { background: var(--asosiy-och); color: var(--asosiy); }
+
+    /* Tablar va formalar */
+    .tablar { display: flex; gap: 4px; padding: 4px; background: var(--sirt-2); border-radius: 12px; margin-bottom: 16px; overflow-x: auto; }
+    .tab { flex: 1; border: 0; background: transparent; color: var(--matn-2); padding: 9px 12px; border-radius: 9px; cursor: pointer; font-weight: 600; font-size: 13px; white-space: nowrap; display: flex; align-items: center; justify-content: center; gap: 6px; }
+    .tab.faol { background: var(--sirt); color: var(--asosiy); box-shadow: var(--soya); }
+    .tab .qulf { font-size: 11px; opacity: .55; }
+    .panel { display: none; } .panel.faol { display: block; }
+    .amal { padding: 14px; border: 1px solid var(--chiziq); border-radius: 12px; margin-bottom: 10px; }
+    .amal h3 { margin: 0 0 4px; font-size: 14px; font-weight: 700; display: flex; align-items: center; gap: 8px; }
+    .amal h3 .n { width: 22px; height: 22px; border-radius: 7px; background: var(--asosiy-och); color: var(--asosiy); display: grid; place-items: center; font-size: 12px; }
+    .amal p { margin: 0 0 10px; color: var(--matn-3); font-size: 12.5px; }
+    .qator { display: flex; gap: 8px; flex-wrap: wrap; align-items: flex-end; }
+    .maydon { flex: 1 1 140px; display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+    .maydon label { font-size: 12px; color: var(--matn-2); font-weight: 500; }
+    input, select { width: 100%; padding: 10px 12px; border: 1.5px solid var(--chiziq); border-radius: 10px; font: inherit; font-size: 14px; background: var(--sirt); color: var(--matn); transition: border-color .15s; }
+    input:focus, select:focus { outline: none; border-color: var(--asosiy); box-shadow: 0 0 0 3px var(--asosiy-och); }
+    .tugma { border: 0; border-radius: 10px; padding: 10px 16px; font-weight: 600; font-size: 14px; cursor: pointer; background: var(--asosiy); color: #fff; transition: .15s; white-space: nowrap; display: inline-flex; align-items: center; gap: 6px; }
+    .tugma:hover { filter: brightness(1.08); transform: translateY(-1px); }
+    .tugma.ikkinchi { background: var(--asosiy-och); color: var(--asosiy); }
+    .tugma.xavf { background: var(--xato); }
+    .tugma.oltin { background: var(--oltin); color: #1E1A4D; }
+    .tugma:disabled { opacity: .55; cursor: progress; transform: none; }
+    .narx-satri { margin-top: 8px; font-size: 13px; color: var(--matn-2); } .narx-satri b { color: var(--matn); }
+
+    /* Egalik taqsimoti */
+    .taqsimot { display: flex; height: 14px; border-radius: 99px; overflow: hidden; background: var(--sirt-2); margin: 4px 0 10px; }
+    .taqsimot div { height: 100%; transition: width .4s; }
+    .legend { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 12.5px; color: var(--matn-2); margin-bottom: 14px; }
+    .legend i { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; }
+    .jadval { overflow-x: auto; }
+    table { border-collapse: collapse; width: 100%; font-size: 13.5px; }
+    th { text-align: left; font-weight: 600; font-size: 12px; color: var(--matn-3); padding: 8px 10px; border-bottom: 1px solid var(--chiziq); white-space: nowrap; }
+    td { padding: 10px; border-bottom: 1px solid var(--chiziq); white-space: nowrap; }
+    tr:last-child td { border-bottom: 0; }
+    tr.tanlangan td { background: var(--asosiy-och); }
+    .son { text-align: right; font-variant-numeric: tabular-nums; }
+    .ega { display: flex; align-items: center; gap: 10px; } .ega .avatar { width: 30px; height: 30px; border-radius: 9px; font-size: 12px; }
+    .mini-bar { width: 70px; height: 6px; border-radius: 99px; background: var(--sirt-2); display: inline-block; vertical-align: middle; margin-left: 8px; overflow: hidden; }
+    .mini-bar i { display: block; height: 100%; background: var(--asosiy); }
+
+    /* Pasport */
+    .pasport dl { display: grid; grid-template-columns: max-content 1fr; gap: 9px 14px; margin: 0 0 14px; }
+    .pasport dt { color: var(--matn-3); font-size: 13px; } .pasport dd { margin: 0; font-weight: 600; word-break: break-all; font-size: 13.5px; }
+    .hujjat { display: flex; align-items: center; gap: 10px; padding: 9px 10px; border-radius: 10px; background: var(--sirt-2); margin-bottom: 6px; }
+    .hujjat .f { width: 30px; height: 30px; border-radius: 8px; background: var(--sirt); display: grid; place-items: center; color: var(--asosiy); font-weight: 800; font-size: 11px; border: 1px solid var(--chiziq); flex: 0 0 30px; }
+    .hujjat div { min-width: 0; } .hujjat b { display: block; font-size: 13px; } .hujjat code { color: var(--matn-3); font-size: 11px; display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    a { color: var(--asosiy); font-weight: 600; text-decoration: none; } a:hover { text-decoration: underline; }
+
+    /* Timeline */
+    .timeline { list-style: none; margin: 0; padding: 0; max-height: 440px; overflow-y: auto; }
+    .timeline li { display: grid; grid-template-columns: 34px 1fr auto; gap: 12px; align-items: start; padding: 10px 0; border-bottom: 1px dashed var(--chiziq); }
+    .timeline li:last-child { border-bottom: 0; }
+    .t-belgi { width: 34px; height: 34px; border-radius: 10px; display: grid; place-items: center; font-size: 15px; font-weight: 800; }
+    .timeline b { font-size: 13.5px; display: block; } .timeline p { margin: 2px 0 0; color: var(--matn-2); font-size: 12.5px; word-break: break-word; }
+    .timeline .blok { font-size: 11.5px; color: var(--matn-3); white-space: nowrap; }
+
+    /* Toast */
+    #toastlar { position: fixed; right: 18px; bottom: 18px; z-index: 50; display: flex; flex-direction: column; gap: 10px; width: min(420px, calc(100vw - 36px)); }
+    .toast { background: var(--sirt); border: 1px solid var(--chiziq); border-left: 4px solid var(--matn-3); border-radius: 12px; padding: 12px 14px; box-shadow: 0 12px 36px -10px rgba(0,0,0,.35); font-size: 13.5px; animation: kirish .25s ease-out; word-break: break-word; }
+    .toast.ok { border-left-color: var(--ok); } .toast.xato { border-left-color: var(--xato); } .toast.kut { border-left-color: var(--asosiy); }
+    .toast b { display: block; margin-bottom: 2px; } .toast small { color: var(--matn-3); }
+    @keyframes kirish { from { opacity: 0; transform: translateY(10px); } }
+    .spinner { width: 14px; height: 14px; border: 2px solid rgba(255,255,255,.4); border-top-color: #fff; border-radius: 50%; animation: aylan .7s linear infinite; display: none; }
+    .tugma.band .spinner { display: inline-block; }
+    @keyframes aylan { to { transform: rotate(360deg); } }
+    .bosh { text-align: center; color: var(--matn-3); padding: 18px; font-size: 13px; }
+
+    @media (max-width: 1000px) {
+      .hero-ichi { grid-template-columns: 1fr; } .bino { display: none; }
+      .ikki { grid-template-columns: 1fr; } .hisoblar { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    }
+    @media (max-width: 600px) {
+      .statlar { grid-template-columns: repeat(2, minmax(0, 1fr)); } .hisoblar { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .konteyner, .hero-ichi, .topbar-ichi { padding-left: 16px; padding-right: 16px; } .bosqich small { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="topbar-ichi">
+      <div class="logo"><span class="logo-belgi">◆</span> UlushMulk <span style="font-weight:500;opacity:.6;font-size:13px">· RWA prototipi</span></div>
+      <div class="tarmoq">
+        <span class="nuqta" id="tarmoq-nuqta"></span>
+        <select id="sel-tarmoq" style="width:auto;padding:5px 8px;font-size:12px;background:rgba(255,255,255,0.15);color:#fff;border:1px solid rgba(255,255,255,0.25);border-radius:8px;cursor:pointer">
+          <option value="hardhat" style="background:#18163A;color:#fff">💻 Hardhat lokal</option>
+          <option value="sepolia" style="background:#18163A;color:#fff">🌐 Sepolia Testnet</option>
+        </select>
+        <button id="btn-hamyon" class="tugma ikkinchi" style="padding:5px 12px;font-size:12px;border-radius:8px;background:rgba(255,255,255,0.18);color:#fff">🔑 Sepolia Hamyoni</button>
+      </div>
+    </div>
+  </div>
+
+  <header class="hero">
+    <div class="hero-ichi">
+      <div>
+        <div style="display:flex;align-items:center;gap:10px;margin-bottom:8px;flex-wrap:wrap">
+          <span class="yorliq">◆ ERC-1155 · Tokenlashtirilgan ko‘chmas mulk</span>
+          <select id="sel-obyekt" style="width:auto;padding:4px 10px;font-size:12px;border-radius:20px;background:rgba(255,255,255,0.18);color:#fff;border:1px solid rgba(255,255,255,0.3);cursor:pointer">
+            <option value="1">1-ob'ekt (Yuklanmoqda…)</option>
+          </select>
+        </div>
+        <h1 id="h-nom">Yuklanmoqda…</h1>
+        <p class="manzil" id="h-manzil">—</p>
+        <div class="statlar">
+          <div class="stat"><span>Ob’ekt bahosi</span><b id="h-baho">—</b></div>
+          <div class="stat oltin"><span>1 ulush narxi</span><b id="h-narx">—</b></div>
+          <div class="stat"><span>Yillik daromadlilik</span><b id="h-foiz">—</b></div>
+          <div class="stat"><span>Investorlarda</span><b id="h-sotilgan">—</b></div>
+        </div>
+      </div>
+      <svg class="bino" viewBox="0 0 380 300" aria-hidden="true">
+        <defs>
+          <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7C72FF"/><stop offset="1" stop-color="#3B2FA8"/></linearGradient>
+          <linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5145D6"/><stop offset="1" stop-color="#2A2380"/></linearGradient>
+          <linearGradient id="g3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F3D894"/><stop offset="1" stop-color="#C9A04E"/></linearGradient>
+        </defs>
+        <ellipse cx="190" cy="282" rx="170" ry="12" fill="rgba(0,0,0,.25)"/>
+        <rect x="40" y="120" width="90" height="160" rx="6" fill="url(#g2)"/>
+        <rect x="130" y="40" width="120" height="240" rx="8" fill="url(#g1)"/>
+        <rect x="250" y="95" width="95" height="185" rx="6" fill="url(#g2)"/>
+        <rect x="175" y="18" width="30" height="24" rx="4" fill="url(#g3)"/>
+        <g fill="rgba(255,255,255,.85)" id="derazalar"></g>
+        <rect x="170" y="238" width="40" height="42" rx="4" fill="url(#g3)"/>
+        <g transform="translate(286 52)">
+          <circle r="30" fill="url(#g3)"/><circle r="22" fill="none" stroke="#1E1A4D" stroke-width="2" stroke-dasharray="4 4"/>
+          <text y="6" text-anchor="middle" font-family="Manrope" font-weight="800" font-size="16" fill="#1E1A4D">1/N</text>
+        </g>
+      </svg>
+    </div>
+  </header>
+
+  <main class="konteyner">
+    <section class="karta">
+      <div class="karta-sarlavha">
+        <h2>Kim sifatida ishlaysiz?</h2>
+        <span class="kichik">Hardhat tugunining sinov hisoblari · MetaMask shart emas</span>
+      </div>
+      <div class="hisoblar" id="hisoblar"></div>
+    </section>
+
+    <section class="karta">
+      <div class="karta-sarlavha"><h2>Ob’ekt hayotiy sikli</h2><span class="kichik" id="pauza-holat"></span></div>
+      <div class="bosqichlar" id="bosqichlar"></div>
+      <div class="maslahat"><span class="belgi">→</span><p id="maslahat-matn">—</p><button class="tugma oltin" id="maslahat-tugma" hidden>O‘tish</button></div>
+    </section>
+
+    <div class="ikki">
+      <section class="karta">
+        <div class="karta-sarlavha"><h2>Mening hisobim</h2><span class="kichik mono" id="men-manzil">—</span></div>
+        <div class="belgilar" id="men-teglar"></div>
+        <div class="men">
+          <div class="katta"><div><span>Yechib olish mumkin bo‘lgan ijara daromadi</span><b id="men-daromad">—</b></div>
+            <button class="tugma" data-amal="daromadniOlish"><span class="spinner"></span>Yechib olish</button></div>
+          <div><span>Ulushlarim</span><b id="men-ulush">—</b></div>
+          <div><span>Ob’ektdagi hissam</span><b id="men-foiz">—</b></div>
+          <div><span>tUZS balansi</span><b id="men-som">—</b></div>
+          <div><span>Jami olingan daromad</span><b id="men-olingan">—</b></div>
+        </div>
+      </section>
+
+      <section class="karta">
+        <div class="tablar" id="tablar">
+          <button class="tab" data-tab="investor">Investor</button>
+          <button class="tab" data-tab="huquq">Huquqshunos</button>
+          <button class="tab" data-tab="emitent">Emitent</button>
+          <button class="tab" data-tab="regulyator">Regulyator</button>
+          <button class="tab" data-tab="admin">Admin</button>
+        </div>
+
+        <div class="panel" data-panel="investor">
+          <div class="amal">
+            <h3><span class="n">₮</span>Ulush sotib olish</h3>
+            <p>To‘lov tUZS da emitentga o‘tadi, ulush hamyoningizga tushadi. Faqat KYC dan o‘tgan hisoblar uchun.</p>
+            <div class="qator">
+              <div class="maydon"><label for="olish-miqdor">Ulushlar soni</label><input id="olish-miqdor" type="number" min="1" value="100"></div>
+              <button class="tugma" data-amal="sotibOlish"><span class="spinner"></span>Sotib olish</button>
+            </div>
+            <div class="narx-satri" id="olish-narx"></div>
+          </div>
+          <div class="amal">
+            <h3><span class="n">⇄</span>Ulushni o‘tkazish (ikkilamchi bozor)</h3>
+            <p>Qabul qiluvchi ham KYC ro‘yxatida bo‘lishi shart — aks holda kontrakt rad etadi.</p>
+            <div class="qator">
+              <div class="maydon"><label for="otkaz-kimga">Kimga</label><select id="otkaz-kimga"></select></div>
+              <div class="maydon" style="flex-basis:90px"><label for="otkaz-miqdor">Miqdor</label><input id="otkaz-miqdor" type="number" min="1" value="10"></div>
+              <button class="tugma" data-amal="otkazish"><span class="spinner"></span>O‘tkazish</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel" data-panel="huquq">
+          <div class="amal">
+            <h3><span class="n">§</span>Huquqiy tekshiruv</h3>
+            <p>Kadastr ko‘chirmasi, taqiq/ipoteka yo‘qligi, baholash va ijara shartnomasi tekshiriladi. Emitent o‘z ob’ektini o‘zi tasdiqlay olmaydi.</p>
+            <div class="maydon" style="margin-bottom:10px"><label for="izoh">Xulosa</label><input id="izoh" value="Kadastr ko‘chirmasi, baholash, ijara shartnomasi tekshirildi; taqiq yo‘q"></div>
+            <div class="qator">
+              <button class="tugma" data-amal="tasdiqlash"><span class="spinner"></span>✓ Tasdiqlash</button>
+              <button class="tugma xavf" data-amal="radEtish"><span class="spinner"></span>✕ Rad etish</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel" data-panel="emitent">
+          <div class="amal" style="background:var(--sirt-2);border:1.5px solid var(--asosiy);box-shadow:0 2px 8px rgba(75,63,209,0.1)">
+            <h3 style="color:var(--asosiy)"><span class="n" style="background:var(--asosiy);color:#fff">＋</span>Yangi ob’ekt yaratish (taklif qilish)</h3>
+            <p>Kadastr hujjati va baholash ma’lumotlari asosida yangi ko‘chmas mulk ob’ektini taklif qiling.</p>
+            <div style="display:grid;gap:8px;margin-bottom:10px">
+              <div class="maydon">
+                <label for="yangi-nom">Ob’ekt nomi va manzili</label>
+                <input id="yangi-nom" placeholder="Masalan: Toshkent, Chilonzor — Biznes markazi" value="Toshkent, Chilonzor tumani — Biznes markazi">
+              </div>
+              <div class="qator">
+                <div class="maydon">
+                  <label for="yangi-kadastr">Kadastr raqami</label>
+                  <input id="yangi-kadastr" placeholder="10:07:01:02:0542" value="10:07:01:02:0542">
+                </div>
+                <div class="maydon">
+                  <label for="yangi-baho">Umumiy bahosi, so‘m</label>
+                  <input id="yangi-baho" type="number" min="1000000" value="2500000000">
+                </div>
+              </div>
+              <div class="qator">
+                <div class="maydon">
+                  <label for="yangi-ulush">Jami ulushlar soni</label>
+                  <input id="yangi-ulush" type="number" min="1" value="10000">
+                </div>
+                <div class="maydon">
+                  <label for="yangi-ijara">Kutilayotgan oylik ijara, so‘m</label>
+                  <input id="yangi-ijara" type="number" min="1" value="20000000">
+                </div>
+              </div>
+            </div>
+            <button class="tugma oltin" data-amal="yangiObyekt" style="width:100%;justify-content:center">
+              <span class="spinner"></span>＋ Yangi ob’ektni yaratish (taklif)
+            </button>
+          </div>
+          <div class="amal">
+            <h3><span class="n">1</span>Tokenlashtirish</h3>
+            <p>Tasdiqlangan ob’ekt uchun barcha ulushlar bir marta chiqariladi — keyin qo‘shimcha emissiya yo‘q.</p>
+            <button class="tugma" data-amal="tokenlashtirish"><span class="spinner"></span>10 000 ulushni chiqarish</button>
+          </div>
+          <div class="amal">
+            <h3><span class="n">2</span>Birlamchi sotuv</h3>
+            <div class="qator">
+              <div class="maydon"><label for="sotuv-narx">1 ulush narxi, so‘m</label><input id="sotuv-narx" type="number" min="1" value="120000"></div>
+              <div class="maydon"><label for="sotuv-miqdor">Sotuvdagi ulushlar</label><input id="sotuv-miqdor" type="number" min="1" value="10000"></div>
+              <button class="tugma" data-amal="sotuvgaQoyish"><span class="spinner"></span>Sotuvga qo‘yish</button>
+            </div>
+          </div>
+          <div class="amal">
+            <h3><span class="n">3</span>Ijara daromadini kiritish</h3>
+            <p>Summa barcha egalarga ulushiga mutanosib taqsimlanadi. Gaz egalar soniga bog‘liq emas.</p>
+            <div class="qator">
+              <div class="maydon"><label for="ijara-summa">Summa, so‘m</label><input id="ijara-summa" type="number" min="1" value="10000000"></div>
+              <div class="maydon" style="flex-basis:100px"><label for="ijara-davr">Davr</label><input id="ijara-davr" value="2026-11"></div>
+              <button class="tugma" data-amal="ijaraKiritish"><span class="spinner"></span>Kiritish</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel" data-panel="regulyator">
+          <div class="amal">
+            <h3><span class="n">❄</span>Muzlatish (AML)</h3>
+            <p>Muzlatilgan manzil ulush jo‘nata olmaydi, qabul qila olmaydi va daromad yecha olmaydi.</p>
+            <div class="qator">
+              <div class="maydon"><label for="reg-manzil">Manzil</label><select id="reg-manzil"></select></div>
+              <button class="tugma xavf" data-amal="muzlatish"><span class="spinner"></span>Muzlatish</button>
+              <button class="tugma ikkinchi" data-amal="ochish"><span class="spinner"></span>Ochish</button>
+            </div>
+          </div>
+          <div class="amal">
+            <h3><span class="n">⚖</span>Majburiy o‘tkazma (sud qarori, meros)</h3>
+            <p>Yuqorida tanlangan manzildan ulush o‘tkaziladi; olinmagan daromad ham mutanosib ko‘chadi.</p>
+            <div class="qator">
+              <div class="maydon"><label for="majb-kimga">Kimga</label><select id="majb-kimga"></select></div>
+              <div class="maydon" style="flex-basis:90px"><label for="majb-miqdor">Miqdor</label><input id="majb-miqdor" type="number" min="1" value="10"></div>
+              <button class="tugma" data-amal="majburiy"><span class="spinner"></span>O‘tkazish</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel" data-panel="admin">
+          <div class="amal">
+            <h3><span class="n">ID</span>KYC ro‘yxati</h3>
+            <p>Zanjirga faqat muddat, davlat kodi (860) va KYC yozuvi xeshi yoziladi — shaxsiy ma’lumot yo‘q.</p>
+            <div class="qator">
+              <div class="maydon"><label for="kyc-manzil">Manzil</label><select id="kyc-manzil"></select></div>
+              <button class="tugma" data-amal="kycQoshish"><span class="spinner"></span>Qo‘shish (1 yil)</button>
+              <button class="tugma xavf" data-amal="kycOlish"><span class="spinner"></span>Chiqarish</button>
+            </div>
+          </div>
+          <div class="amal">
+            <h3><span class="n">⏸</span>Platforma</h3>
+            <p>“Vaqtni +1 yil surish” — barcha KYC muddatini o‘tkazib, transferlar bloklanishini ko‘rsatadi.</p>
+            <div class="qator">
+              <button class="tugma xavf" data-amal="pauza"><span class="spinner"></span>Pauza</button>
+              <button class="tugma ikkinchi" data-amal="davom"><span class="spinner"></span>Davom ettirish</button>
+              <button class="tugma ikkinchi" data-amal="vaqt"><span class="spinner"></span>⏩ Vaqtni +1 yil</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <section class="karta">
+      <div class="karta-sarlavha"><h2>Ulush egalari</h2><span class="kichik" id="jami-ijara">—</span></div>
+      <div class="taqsimot" id="taqsimot"></div>
+      <div class="legend" id="legend"></div>
+      <div class="jadval">
+        <table>
+          <thead><tr><th>Hisob</th><th>KYC</th><th class="son">Ulush</th><th class="son">Hissa</th><th class="son">tUZS balansi</th><th class="son">Olingan</th><th class="son">Olinishi mumkin</th></tr></thead>
+          <tbody id="egalar"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <div class="ikki" style="grid-template-columns: 1fr 1.35fr">
+      <section class="karta pasport">
+        <div class="karta-sarlavha"><h2>IPFS pasport</h2><a href="pasport.json" target="_blank">pasport.json ↗</a></div>
+        <dl>
+          <dt>Kadastr</dt><dd id="p-kadastr">—</dd>
+          <dt>Ulushlar</dt><dd id="p-ulush">—</dd>
+          <dt>Sotuv</dt><dd id="p-sotuv">—</dd>
+          <dt>uri(1)</dt><dd class="mono" id="p-uri">—</dd>
+          <dt>Merkle ildizi</dt><dd class="mono" id="p-ildiz">—</dd>
+        </dl>
+        <div id="p-hujjatlar"></div>
+      </section>
+      <section class="karta">
+        <div class="karta-sarlavha"><h2>Blokcheyn hodisalari</h2><span class="kichik" id="blok-raqam">—</span></div>
+        <ul class="timeline" id="jurnal"></ul>
+      </section>
+    </div>
+  </main>
+
+  <div id="modal-hamyon" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,0.65);backdrop-filter:blur(6px);z-index:100;align-items:center;justify-content:center;padding:16px">
+    <div style="background:var(--sirt);border:1px solid var(--chiziq);border-radius:18px;max-width:540px;width:100%;box-shadow:var(--soya);padding:24px;position:relative">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:16px">
+        <h2 style="margin:0;font-size:18px;display:flex;align-items:center;gap:8px">🔑 Sepolia Hamyoni <span style="font-size:12px;font-weight:normal;opacity:.7">(MetaMask shart emas)</span></h2>
+        <button id="modal-yopish" style="background:none;border:none;font-size:20px;cursor:pointer;color:var(--matn-3)">✕</button>
+      </div>
+      
+      <div style="display:grid;gap:14px">
+        <div style="background:var(--sirt-2);padding:14px;border-radius:12px">
+          <div style="display:flex;justify-content:space-between;font-size:12.5px;color:var(--matn-2);margin-bottom:4px">
+            <span>Hamyon manzili:</span>
+            <a id="sepolia-scan-link" href="#" target="_blank" style="color:var(--asosiy);text-decoration:underline">Etherscan da ko‘rish ↗</a>
+          </div>
+          <div id="sepolia-manzil" class="mono" style="font-weight:600;word-break:break-all;font-size:13px">—</div>
+          <div style="margin-top:8px;display:flex;justify-content:space-between;align-items:center">
+            <span style="font-size:13px">Sepolia ETH balansi:</span>
+            <b id="sepolia-eth-balans" style="font-size:15px;color:var(--ok)">0.0000 ETH</b>
+          </div>
+        </div>
+
+        <div>
+          <label style="font-size:12px;font-weight:600;display:block;margin-bottom:4px">Private Key (Yopiq kalit)</label>
+          <div style="display:flex;gap:8px">
+            <input type="password" id="sepolia-pk-input" placeholder="0x..." style="font-family:monospace;font-size:12px">
+            <button id="btn-pk-saqlash" class="tugma" style="padding:8px 14px;font-size:13px">Saqlash</button>
+            <button id="btn-pk-yangi" class="tugma ikkinchi" style="padding:8px 12px;font-size:13px" title="Yangi tasodifiy hamyon yaratish">🎲 Yangi</button>
+          </div>
+          <small style="color:var(--matn-3);font-size:11.5px;margin-top:4px;display:block">Kalit faqat brauzeringiz xotirasida (localStorage) saqlanadi, xavfsiz ishlatiladi.</small>
+        </div>
+
+        <div style="background:var(--oltin-och);border:1px solid color-mix(in srgb, var(--oltin) 35%, transparent);padding:12px 14px;border-radius:12px;font-size:12.5px">
+          <b>💧 Bepul Sepolia ETH olish (Kranlar / Faucets):</b>
+          <p style="margin:4px 0 8px;color:var(--matn-2)">Sepolia tarmog‘ida tranzaksiya o‘tkazish uchun test ETH kerak:</p>
+          <div style="display:flex;gap:12px;flex-wrap:wrap">
+            <a href="https://cloud.google.com/application/web3/faucet/ethereum/sepolia" target="_blank" style="color:var(--asosiy);font-weight:600;text-decoration:underline">Google Cloud Faucet ↗</a>
+            <a href="https://faucets.chain.link/sepolia" target="_blank" style="color:var(--asosiy);font-weight:600;text-decoration:underline">Chainlink Faucet ↗</a>
+            <a href="https://sepolia-faucet.pk910.de" target="_blank" style="color:var(--asosiy);font-weight:600;text-decoration:underline">PoW Faucet (avtomatik) ↗</a>
+          </div>
+        </div>
+
+        <div style="padding-top:6px;border-top:1px solid var(--chiziq)">
+          <button id="btn-deploy-sepolia" class="tugma oltin" style="width:100%;justify-content:center;padding:12px">
+            <span class="spinner"></span>🚀 Kontraktlarni Sepolia ga deploy qilish
+          </button>
+        </div>
+        <div id="deploy-holat" style="font-size:12px;color:var(--matn-2);display:none;white-space:pre-wrap;background:var(--sirt-2);padding:10px;border-radius:8px;max-height:120px;overflow-y:auto;font-family:monospace"></div>
+      </div>
+    </div>
+  </div>
+
+  <div id="toastlar"></div>
+
+  <script src="ethers.umd.min.js"></script>
+  <script>if (typeof ethers === 'undefined') document.write('<script src="https://cdnjs.cloudflare.com/ajax/libs/ethers/6.13.5/ethers.umd.min.js"><\\/script>');</script>
+  <script src="config.js"></script>
+  <script src="config.sepolia.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

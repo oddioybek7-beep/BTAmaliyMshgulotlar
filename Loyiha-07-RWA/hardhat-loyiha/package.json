@@ -1,0 +1,22 @@
+{
+  "name": "loyiha-07-rwa",
+  "version": "1.0.0",
+  "private": true,
+  "description": "7-loyiha · Ko'chmas mulkni ulushli tokenlashtirish (RWA): ERC-1155 + KYC + ijara daromadi taqsimoti + IPFS pasport",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "pasport": "node scripts/pasport.js",
+    "demo": "hardhat run scripts/demo.js",
+    "gaz": "node scripts/gaz.js",
+    "coverage": "hardhat coverage",
+    "tugun": "hardhat node",
+    "web:deploy": "hardhat run scripts/deploy-web.js --network localhost",
+    "web": "node scripts/server.js"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "6.1.2",
+    "@openzeppelin/contracts": "5.4.0",
+    "hardhat": "2.29.1"
+  }
+}
