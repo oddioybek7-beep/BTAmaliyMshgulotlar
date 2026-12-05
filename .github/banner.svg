@@ -127,9 +127,9 @@
   <g class="ok"><text x="996" y="190" font-family="Consolas 'SF Mono' Menlo monospace" font-size="11" fill="#9fb3cf">4 042 938</text><text x="996" y="222" font-family="Consolas,'SF Mono',Menlo,monospace" font-size="11" fill="#2ecc71">00000034d660…</text><text x="1124" y="114" text-anchor="end" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#2ecc71">✓</text></g>
   <text class="mn" x="1138" y="80" text-anchor="end" font-family="Consolas,'SF Mono',Menlo,monospace" font-size="10" fill="#f2cc60" opacity="0">mayning…</text>
   <g class="av" opacity="0">
-    <text x="622" y="272" font-family="Consolas,'SF Mono',Menlo,monospace" font-size="11" fill="#7d8590">SHA-256("salom") = <tspan fill="#9fb3cf">8697a8d41bed440e5045…</tspan></text>
-    <text x="622" y="292" font-family="Consolas,'SF Mono',Menlo,monospace" font-size="11" fill="#7d8590">SHA-256("Salom") = <tspan fill="#f2cc60">4f31af3176813e02ea68…</tspan></text>
-    <text x="1138" y="282" text-anchor="end" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#a9c7f5">1 harf → butunlay boshqa xesh</text>
+    <text x="622" y="272" font-family="Consolas,'SF Mono',Menlo,monospace" font-size="11" fill="#7d8590">SHA-256("salom") = <tspan fill="#9fb3cf">038f270ca678c66f5bf393f9…</tspan></text>
+    <text x="622" y="292" font-family="Consolas,'SF Mono',Menlo,monospace" font-size="11" fill="#7d8590">SHA-256("Salom") = <tspan fill="#f2cc60">441f71d48aacacdc18293201…</tspan></text>
+    <text x="1138" y="282" text-anchor="end" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#a9c7f5">1 harf → 125/256 bit o'zgardi</text>
   </g>
 </g>
 <rect x=".5" y=".5" width="1199" height="359" rx="18" fill="none" stroke="#24324d"/>
