@@ -2,6 +2,10 @@
   <a href="https://github.com/oddioybek7-beep/BTAmaliyMshgulotlar"><img src=".github/banner.svg" width="100%" alt="Blokcheyn amaliy mashg'ulotlari" /></a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/oddioybek7-beep/BTAmaliyMshgulotlar"><img src=".github/preview.svg" width="100%" alt="Ko'rinish" /></a>
+</p>
+
 # ⛓️ Blokcheyn texnologiyalari: amaliy mashg'ulotlar
 
 Blokcheyn texnologiyalari fani bo'yicha 24 ta amaliy mashg'ulot (A01–A24) va RWA loyihasi. Har bir mashg'ulot papkasida o'qituvchi uchun topshiriq, talaba uchun topshiriq (`.docx`) va ishlaydigan kodlar (`Kodlar/`) bor.
