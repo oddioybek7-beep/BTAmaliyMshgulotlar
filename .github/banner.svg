@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b0f17"/><stop offset=".6" stop-color="#0d1730"/><stop offset="1" stop-color="#0a2350"/></linearGradient>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#1b2a44" stroke-width="1"/></pattern>
+  <radialGradient id="glow" cx=".8" cy=".3" r=".6"><stop offset="0" stop-color="#409cff" stop-opacity=".18"/><stop offset="1" stop-color="#409cff" stop-opacity="0"/></radialGradient>
+  <clipPath id="card"><rect width="1200" height="360" rx="18"/></clipPath>
+  
+</defs>
+<style>
+
+  .ap{opacity:0;animation:ap 12s ease-out infinite}
+  @keyframes ap{0%{opacity:0;transform:translateY(8px)}5%{opacity:1;transform:none}90%{opacity:1}97%,100%{opacity:0}}
+  .m0{opacity:0;animation:m0 12s steps(1) infinite} @keyframes m0{0%{opacity:0}3.33%{opacity:1}6.77%,100%{opacity:0}}
+  .m1{opacity:0;animation:m1 12s steps(1) infinite} @keyframes m1{0%{opacity:0}6.77%{opacity:1}10.21%,100%{opacity:0}}
+  .m2{opacity:0;animation:m2 12s steps(1) infinite} @keyframes m2{0%{opacity:0}10.21%{opacity:1}13.65%,100%{opacity:0}}
+  .m3{opacity:0;animation:m3 12s steps(1) infinite} @keyframes m3{0%{opacity:0}13.65%{opacity:1}17.08%,100%{opacity:0}}
+  .m4{opacity:0;animation:m4 12s steps(1) infinite} @keyframes m4{0%{opacity:0}17.08%{opacity:1}20.52%,100%{opacity:0}}
+  .m5{opacity:0;animation:m5 12s steps(1) infinite} @keyframes m5{0%{opacity:0}20.52%{opacity:1}23.96%,100%{opacity:0}}
+  .m6{opacity:0;animation:m6 12s steps(1) infinite} @keyframes m6{0%{opacity:0}23.96%{opacity:1}27.40%,100%{opacity:0}}
+  .m7{opacity:0;animation:m7 12s steps(1) infinite} @keyframes m7{0%{opacity:0}27.40%{opacity:1}30.83%,100%{opacity:0}}
+  .m8{opacity:0;animation:m8 12s steps(1) infinite} @keyframes m8{0%{opacity:0}30.83%{opacity:1}34.27%,100%{opacity:0}}
+  .m9{opacity:0;animation:m9 12s steps(1) infinite} @keyframes m9{0%{opacity:0}34.27%{opacity:1}37.71%,100%{opacity:0}}
+  .m10{opacity:0;animation:m10 12s steps(1) infinite} @keyframes m10{0%{opacity:0}37.71%{opacity:1}41.15%,100%{opacity:0}}
+  .m11{opacity:0;animation:m11 12s steps(1) infinite} @keyframes m11{0%{opacity:0}41.15%{opacity:1}44.58%,100%{opacity:0}}
+  .m12{opacity:0;animation:m12 12s steps(1) infinite} @keyframes m12{0%{opacity:0}44.58%{opacity:1}48.02%,100%{opacity:0}}
+  .m13{opacity:0;animation:m13 12s steps(1) infinite} @keyframes m13{0%{opacity:0}48.02%{opacity:1}51.46%,100%{opacity:0}}
+  .m14{opacity:0;animation:m14 12s steps(1) infinite} @keyframes m14{0%{opacity:0}51.46%{opacity:1}54.90%,100%{opacity:0}}
+  .m15{opacity:0;animation:m15 12s steps(1) infinite} @keyframes m15{0%{opacity:0}54.90%{opacity:1}58.33%,100%{opacity:0}}
+  .ok{opacity:0;animation:ok 12s infinite} @keyframes ok{0%,58.33%{opacity:0}60.42%,90.00%{opacity:1}92.08%,100%{opacity:0}}
+  .bx{animation:bx 12s infinite} @keyframes bx{0%,58.33%{opacity:0}60.42%,90.00%{opacity:1}92.08%,100%{opacity:0}}
+  .mn{animation:mn 12s infinite} @keyframes mn{0%,1.67%{opacity:0}3.75%,56.67%{opacity:1}58.75%,100%{opacity:0}}
+  .av{animation:av 12s infinite} @keyframes av{0%,8.33%{opacity:0}10.42%,90.00%{opacity:1}92.08%,100%{opacity:0}}
+  .live{animation:lv 1.2s ease-in-out infinite alternate}
+  @keyframes lv{to{opacity:.3}}
+  .ring{transform-box:fill-box;transform-origin:center;animation:ring 1.8s ease-out infinite}
+  @keyframes ring{0%{transform:scale(.5);opacity:.9}100%{transform:scale(2.8);opacity:0}}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}.cd,.ap,.lb,.dr{opacity:1!important;stroke-dashoffset:0!important}}
+</style>
+<g clip-path="url(#card)">
+  <rect width="1200" height="360" fill="url(#bg)"/>
+  <rect width="1200" height="360" fill="url(#grid)" opacity=".5"/>
+  <rect width="1200" height="360" fill="url(#glow)"/>
+  <g>
+    <rect x="44" y="36" width="92" height="26" rx="13" fill="#0f2a1f" stroke="#1f6f4a"/>
+    <circle cx="60" cy="49" r="4" fill="#2ecc71" class="live"/>
+    <text x="72" y="54" font-family="Consolas,'SF Mono',Menlo,monospace" font-size="12" letter-spacing="3" fill="#2ecc71">LIVE</text>
+    <text x="152" y="54" font-family="Consolas,'SF Mono',Menlo,monospace" font-size="12" letter-spacing="3" fill="#409cff">PYTHON · SOLIDITY · 24 MASHG'ULOT</text>
+    <text x="44" y="112" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="42" font-weight="800" fill="#e6edf3">Blokcheyn amaliyoti</text>
+    <text x="44" y="144" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" fill="#a9c7f5">SHA-256 · Merkle · PoW / PoS · ERC-20 / 721 · DeFi · DAO · audit</text>
+  </g>
+  <g class="ap" style="animation-delay:0.25s">
+    <rect x="44" y="172" width="248" height="62" rx="12" fill="#0a0e15" stroke="#24324d"/>
+    <rect x="44" y="184" width="3" height="38" rx="1.5" fill="#409cff"/>
+    <rect x="58" y="185" width="36" height="36" rx="10" fill="#409cff" fill-opacity=".16" stroke="#409cff" stroke-opacity=".5"/>
+    <text x="76" y="208" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="800" fill="#409cff">#</text>
+    <text x="104" y="201" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#e6edf3">Kriptografiya</text>
+    <text x="104" y="219" font-family="Consolas,'SF Mono',Menlo,monospace" font-size="10.5" fill="#7d8590">A01–A10 · xesh, kalit, PoW</text>
+  </g>
+  <g class="ap" style="animation-delay:0.55s">
+    <rect x="306" y="172" width="248" height="62" rx="12" fill="#0a0e15" stroke="#24324d"/>
+    <rect x="306" y="184" width="3" height="38" rx="1.5" fill="#a855f7"/>
+    <rect x="320" y="185" width="36" height="36" rx="10" fill="#a855f7" fill-opacity=".16" stroke="#a855f7" stroke-opacity=".5"/>
+    <text x="338" y="208" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="800" fill="#a855f7">{ }</text>
+    <text x="366" y="201" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#e6edf3">Smart-kontrakt</text>
+    <text x="366" y="219" font-family="Consolas,'SF Mono',Menlo,monospace" font-size="10.5" fill="#7d8590">A11–A16 · Solidity, ERC</text>
+  </g>
+  <g class="ap" style="animation-delay:0.85s">
+    <rect x="44" y="246" width="248" height="62" rx="12" fill="#0a0e15" stroke="#24324d"/>
+    <rect x="44" y="258" width="3" height="38" rx="1.5" fill="#2ecc71"/>
+    <rect x="58" y="259" width="36" height="36" rx="10" fill="#2ecc71" fill-opacity=".16" stroke="#2ecc71" stroke-opacity=".5"/>
+    <text x="76" y="282" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="800" fill="#2ecc71">Ξ</text>
+    <text x="104" y="275" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#e6edf3">DeFi va DAO</text>
+    <text x="104" y="293" font-family="Consolas,'SF Mono',Menlo,monospace" font-size="10.5" fill="#7d8590">A17–A23 · oracle, DEX, audit</text>
+  </g>
+  <g class="ap" style="animation-delay:1.15s">
+    <rect x="306" y="246" width="248" height="62" rx="12" fill="#0a0e15" stroke="#24324d"/>
+    <rect x="306" y="258" width="3" height="38" rx="1.5" fill="#f59e0b"/>
+    <rect x="320" y="259" width="36" height="36" rx="10" fill="#f59e0b" fill-opacity=".16" stroke="#f59e0b" stroke-opacity=".5"/>
+    <text x="338" y="282" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="800" fill="#f59e0b">RWA</text>
+    <text x="366" y="275" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#e6edf3">Tokenizatsiya</text>
+    <text x="366" y="293" font-family="Consolas,'SF Mono',Menlo,monospace" font-size="10.5" fill="#7d8590">Loyiha-07 · ko'chmas mulk</text>
+  </g>
+  <text x="44" y="338" font-family="Consolas,'SF Mono',Menlo,monospace" font-size="12.5" fill="#7d8590">↗ github.com/oddioybek7-beep/BTAmaliyMshgulotlar</text>
+  <rect x="600" y="32" width="560" height="296" rx="14" fill="#0a0e15" fill-opacity=".85" stroke="#24324d"/>
+  <text x="622" y="62" font-family="Consolas,'SF Mono',Menlo,monospace" font-size="11.5" letter-spacing="2.5" fill="#409cff">PROOF OF WORK · MAYNING</text>
+  <text x="1138" y="62" text-anchor="end" font-family="Consolas,'SF Mono',Menlo,monospace" font-size="11.5" fill="#7d8590">qiyinlik: 0000…</text>
+  <rect x="622" y="88" width="156" height="150" rx="10" fill="#0d1420" stroke="#2ecc71" stroke-opacity=".7"/>
+  <text x="636" y="114" font-family="Consolas,'SF Mono',Menlo,monospace" font-size="12" font-weight="700" fill="#e6edf3">BLOK #841 205</text>
+  <text x="636" y="138" font-family="Consolas,'SF Mono',Menlo,monospace" font-size="10" fill="#7d8590">prev</text><text x="636" y="152" font-family="Consolas,'SF Mono',Menlo,monospace" font-size="11" fill="#9fb3cf">0000d1371c…</text>
+  <text x="636" y="176" font-family="Consolas,'SF Mono',Menlo,monospace" font-size="10" fill="#7d8590">nonce</text>
+  <text x="636" y="206" font-family="Consolas,'SF Mono',Menlo,monospace" font-size="10" fill="#7d8590">hash</text>
+  <text x="636" y="190" font-family="Consolas,'SF Mono',Menlo,monospace" font-size="11" fill="#9fb3cf">1415985</text>
+  <text x="636" y="222" font-family="Consolas,'SF Mono',Menlo,monospace" font-size="11" fill="#2ecc71">0000a4c123b1…</text>
+  <text x="764" y="114" text-anchor="end" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#2ecc71">✓</text>
+  <line x1="782" x2="798" y1="163.0" y2="163.0" stroke="#2ecc71" stroke-width="2"/><polygon points="798,158.0 804,163.0 798,168.0" fill="#2ecc71"/>
+  <rect x="802" y="88" width="156" height="150" rx="10" fill="#0d1420" stroke="#2ecc71" stroke-opacity=".7"/>
+  <text x="816" y="114" font-family="Consolas,'SF Mono',Menlo,monospace" font-size="12" font-weight="700" fill="#e6edf3">BLOK #841 206</text>
+  <text x="816" y="138" font-family="Consolas,'SF Mono',Menlo,monospace" font-size="10" fill="#7d8590">prev</text><text x="816" y="152" font-family="Consolas,'SF Mono',Menlo,monospace" font-size="11" fill="#9fb3cf">00007149d4…</text>
+  <text x="816" y="176" font-family="Consolas,'SF Mono',Menlo,monospace" font-size="10" fill="#7d8590">nonce</text>
+  <text x="816" y="206" font-family="Consolas,'SF Mono',Menlo,monospace" font-size="10" fill="#7d8590">hash</text>
+  <text x="816" y="190" font-family="Consolas,'SF Mono',Menlo,monospace" font-size="11" fill="#9fb3cf">5535601</text>
+  <text x="816" y="222" font-family="Consolas,'SF Mono',Menlo,monospace" font-size="11" fill="#2ecc71">0000612dd272…</text>
+  <text x="944" y="114" text-anchor="end" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#2ecc71">✓</text>
+  <line x1="962" x2="978" y1="163.0" y2="163.0" stroke="#2ecc71" stroke-width="2"/><polygon points="978,158.0 984,163.0 978,168.0" fill="#2ecc71"/>
+  <rect x="982" y="88" width="156" height="150" rx="10" fill="#0d1420" stroke="#24324d" stroke-opacity=".7"/>
+  <text x="996" y="114" font-family="Consolas,'SF Mono',Menlo,monospace" font-size="12" font-weight="700" fill="#e6edf3">BLOK #841 207</text>
+  <text x="996" y="138" font-family="Consolas,'SF Mono',Menlo,monospace" font-size="10" fill="#7d8590">prev</text><text x="996" y="152" font-family="Consolas,'SF Mono',Menlo,monospace" font-size="11" fill="#9fb3cf">000039536b…</text>
+  <text x="996" y="176" font-family="Consolas,'SF Mono',Menlo,monospace" font-size="10" fill="#7d8590">nonce</text>
+  <text x="996" y="206" font-family="Consolas,'SF Mono',Menlo,monospace" font-size="10" fill="#7d8590">hash</text>
+  <g class="m0"><text x="996" y="190" font-family="Consolas 'SF Mono' Menlo monospace" font-size="11" fill="#f2cc60">3 433 937</text><text x="996" y="222" font-family="Consolas,'SF Mono',Menlo,monospace" font-size="11" fill="#f43f5e">216fdaeeb975…</text></g>
+  <g class="m1"><text x="996" y="190" font-family="Consolas 'SF Mono' Menlo monospace" font-size="11" fill="#f2cc60">3 488 746</text><text x="996" y="222" font-family="Consolas,'SF Mono',Menlo,monospace" font-size="11" fill="#f43f5e">729fae923d5a…</text></g>
+  <g class="m2"><text x="996" y="190" font-family="Consolas 'SF Mono' Menlo monospace" font-size="11" fill="#f2cc60">3 507 706</text><text x="996" y="222" font-family="Consolas,'SF Mono',Menlo,monospace" font-size="11" fill="#f43f5e">fd12aabfe228…</text></g>
+  <g class="m3"><text x="996" y="190" font-family="Consolas 'SF Mono' Menlo monospace" font-size="11" fill="#f2cc60">3 547 776</text><text x="996" y="222" font-family="Consolas,'SF Mono',Menlo,monospace" font-size="11" fill="#f43f5e">219e9cb0eb53…</text></g>
+  <g class="m4"><text x="996" y="190" font-family="Consolas 'SF Mono' Menlo monospace" font-size="11" fill="#f2cc60">3 589 130</text><text x="996" y="222" font-family="Consolas,'SF Mono',Menlo,monospace" font-size="11" fill="#f43f5e">16947ccf25ec…</text></g>
+  <g class="m5"><text x="996" y="190" font-family="Consolas 'SF Mono' Menlo monospace" font-size="11" fill="#f2cc60">3 634 138</text><text x="996" y="222" font-family="Consolas,'SF Mono',Menlo,monospace" font-size="11" fill="#f43f5e">84d8dbc74254…</text></g>
+  <g class="m6"><text x="996" y="190" font-family="Consolas 'SF Mono' Menlo monospace" font-size="11" fill="#f2cc60">3 658 339</text><text x="996" y="222" font-family="Consolas,'SF Mono',Menlo,monospace" font-size="11" fill="#f43f5e">70f58904dba4…</text></g>
+  <g class="m7"><text x="996" y="190" font-family="Consolas 'SF Mono' Menlo monospace" font-size="11" fill="#f2cc60">3 712 591</text><text x="996" y="222" font-family="Consolas,'SF Mono',Menlo,monospace" font-size="11" fill="#f43f5e">1ecccc3fc162…</text></g>
+  <g class="m8"><text x="996" y="190" font-family="Consolas 'SF Mono' Menlo monospace" font-size="11" fill="#f2cc60">3 735 272</text><text x="996" y="222" font-family="Consolas,'SF Mono',Menlo,monospace" font-size="11" fill="#f43f5e">e53a13043b02…</text></g>
+  <g class="m9"><text x="996" y="190" font-family="Consolas 'SF Mono' Menlo monospace" font-size="11" fill="#f2cc60">3 757 900</text><text x="996" y="222" font-family="Consolas,'SF Mono',Menlo,monospace" font-size="11" fill="#f43f5e">c48bbf33feff…</text></g>
+  <g class="m10"><text x="996" y="190" font-family="Consolas 'SF Mono' Menlo monospace" font-size="11" fill="#f2cc60">3 787 337</text><text x="996" y="222" font-family="Consolas,'SF Mono',Menlo,monospace" font-size="11" fill="#f43f5e">243a8f506b40…</text></g>
+  <g class="m11"><text x="996" y="190" font-family="Consolas 'SF Mono' Menlo monospace" font-size="11" fill="#f2cc60">3 846 022</text><text x="996" y="222" font-family="Consolas,'SF Mono',Menlo,monospace" font-size="11" fill="#f43f5e">928b5b7a767c…</text></g>
+  <g class="m12"><text x="996" y="190" font-family="Consolas 'SF Mono' Menlo monospace" font-size="11" fill="#f2cc60">3 903 510</text><text x="996" y="222" font-family="Consolas,'SF Mono',Menlo,monospace" font-size="11" fill="#f43f5e">76fb008f86be…</text></g>
+  <g class="m13"><text x="996" y="190" font-family="Consolas 'SF Mono' Menlo monospace" font-size="11" fill="#f2cc60">3 959 900</text><text x="996" y="222" font-family="Consolas,'SF Mono',Menlo,monospace" font-size="11" fill="#f43f5e">bb2737f6a6f0…</text></g>
+  <g class="m14"><text x="996" y="190" font-family="Consolas 'SF Mono' Menlo monospace" font-size="11" fill="#f2cc60">4 000 322</text><text x="996" y="222" font-family="Consolas,'SF Mono',Menlo,monospace" font-size="11" fill="#f43f5e">b23c6f5da2ce…</text></g>
+  <g class="m15"><text x="996" y="190" font-family="Consolas 'SF Mono' Menlo monospace" font-size="11" fill="#f2cc60">4 035 627</text><text x="996" y="222" font-family="Consolas,'SF Mono',Menlo,monospace" font-size="11" fill="#f43f5e">255404e4fb44…</text></g>
+  <rect class="bx" x="982" y="88" width="156" height="150" rx="10" fill="#2ecc71" fill-opacity=".07" stroke="#2ecc71" stroke-width="1.5" opacity="0"/>
+  <g class="ok"><text x="996" y="190" font-family="Consolas 'SF Mono' Menlo monospace" font-size="11" fill="#9fb3cf">4 042 938</text><text x="996" y="222" font-family="Consolas,'SF Mono',Menlo,monospace" font-size="11" fill="#2ecc71">00000034d660…</text><text x="1124" y="114" text-anchor="end" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#2ecc71">✓</text></g>
+  <text class="mn" x="1138" y="80" text-anchor="end" font-family="Consolas,'SF Mono',Menlo,monospace" font-size="10" fill="#f2cc60" opacity="0">mayning…</text>
+  <g class="av" opacity="0">
+    <text x="622" y="272" font-family="Consolas,'SF Mono',Menlo,monospace" font-size="11" fill="#7d8590">SHA-256("salom") = <tspan fill="#9fb3cf">8697a8d41bed440e5045…</tspan></text>
+    <text x="622" y="292" font-family="Consolas,'SF Mono',Menlo,monospace" font-size="11" fill="#7d8590">SHA-256("Salom") = <tspan fill="#f2cc60">4f31af3176813e02ea68…</tspan></text>
+    <text x="1138" y="282" text-anchor="end" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#a9c7f5">1 harf → butunlay boshqa xesh</text>
+  </g>
+</g>
+<rect x=".5" y=".5" width="1199" height="359" rx="18" fill="none" stroke="#24324d"/>
+</svg>
